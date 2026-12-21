@@ -45,7 +45,7 @@ func main() {
 		case string:
 			fmt.Println("I am a string")
 		default:
-			fmt.Println("I am an unknown type")
+			fmt.Println("I am an unknown type", t)
 		}
 	}
 	whoami(10)

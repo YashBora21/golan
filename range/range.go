@@ -21,7 +21,7 @@ func main() {
 	}
 
 	// range on string
-	//c is the unocode  and i  starting byte of rune above than 255 if  255 >   then 1 byte 255<   then gretater the 2 byte
+	//c is the unicode  and i  starting byte of rune above than 255 if  255 >   then 1 byte 255<   then gretater the 2 byte
 	for i, c := range "yash bora" {
 		fmt.Println(i, string(c))
 	}

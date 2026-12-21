@@ -18,4 +18,6 @@ func main() {
 	// multi dimensional array
 	var multi [2][3]int = [2][3]int{{1, 2, 3}, {4, 5, 6}}
 	fmt.Println(multi)
+	// it is fixed size constant time acess and memory allocation is done at compile time
+
 }

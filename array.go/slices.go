@@ -36,6 +36,6 @@ func main() {
 	// multi dimensional slice
 	var multi = [][]int{{1, 2, 3}, {4, 5, 6}}
 	fmt.Println(multi)
-
+	//method
 	fmt.Println(slices.Equal(arr1, arr2))
 }
